@@ -27,3 +27,5 @@ The analytical case yields −41.72 dBm received power and 27.78 dB fade margin.
 - [Proposed installation](docs/07-instalacion-propuesta.md)
 - [Conclusions and references](docs/08-conclusiones-y-referencias.md)
 - [Technical review and open questions](docs/revision-tecnica.md)
+
+[View the project in Engineering Portfolio](https://nicolasfontana-creator.github.io/engineering-portfolio/en/projects/microwave-radio-link/)

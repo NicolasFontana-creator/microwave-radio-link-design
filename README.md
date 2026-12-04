@@ -27,3 +27,5 @@ El cálculo analítico arroja −41,72 dBm en recepción y 27,78 dB de margen. L
 - [Instalación propuesta e interconexión](docs/07-instalacion-propuesta.md)
 - [Conclusiones y referencias](docs/08-conclusiones-y-referencias.md)
 - [Revisión técnica del informe académico](docs/revision-tecnica.md)
+
+[Ver el trabajo en Engineering Portfolio](https://nicolasfontana-creator.github.io/engineering-portfolio/proyectos/radioenlace-microondas/)
