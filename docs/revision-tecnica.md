@@ -4,7 +4,7 @@ Las páginas corresponden al TP de Fontana y Terlin. «Verificado» indica que s
 
 | Dato original y página | Problema | Verificación efectuada | Corrección propuesta | Estado |
 |---|---|---|---|---|
-| 5,88 km en el perfil y 6,15 km en el anexo (pp. 13–19, 41–43) | Cambian las distancias parciales y la geometría | Para el obstáculo a 2,44 km quedan 3,44 o 3,71 km | Fijar los extremos de referencia y regenerar el perfil | Pendiente |
+| 5,88 km en el perfil y 6,15 km en el anexo (pp. 13–19, 41–43) | Cambian las distancias parciales y la geometría | Para el obstáculo a 2,44 km quedan 3,44 o 3,71 km | Adoptar la distancia definitiva de 5,88 km confirmada por el autor. Conservar los resultados históricos de 6,15 km hasta recalcular la geometría del anexo | Distancia confirmada · recálculo pendiente |
 | F1 = 4,4 m, F2 = 6,22 m, cálculo a 23 GHz (pp. 16–18, 41–43) | El cuerpo menciona 22 GHz y el anexo parte de 25 m | Para 5,88 km, 22,078 GHz y alturas 23/12 m se obtienen 82,7 % y 71,4 % de F1 libre a 2,44 km según k | Repetir el cálculo punto por punto con el perfil acordado | Pendiente |
 | 0,03 km en tabla 4 y 0,30 km en plantilla (pp. 14, 22) | La identificación del obstáculo que genera 6,02 dB es ambigua | Se contrastaron posición y despejamiento registrados | Vincular cada fila de la plantilla a un obstáculo del perfil | Requiere información adicional |
 | −41,72 y −47,68 dBm (pp. 19, 22) | Los dos presupuestos usan pérdidas diferentes | 22 + 71 − 134,72 = −41,72 y 22 + 71 − 140,68 = −47,68 | Presentar ambos casos y sus hipótesis; conservar la diferencia de redondeo de 0,01 dB en la plantilla | Verificado |
